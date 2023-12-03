@@ -6,7 +6,8 @@ Warning: At the moment adding the Punching system will require a decent understa
 ### Not necessary, but nice to have tools:
 * [hfcRed's Animation Repathing tool](https://github.com/hfcRed/Animation-Repathing) - Helps fix animations that may have broken when you move objects around the hierarchy
 
-The Punching system requires the [VRLabs Ragdoll system](https://github.com/VRLabs/Ragdoll-System) to be installed onto the avatar first as it builds off of/modifies parts of that system. If you want to add sounds on collisons/ragdolling later make sure to check the boxes on the script here otherwise it won't generate the additional systems. I would also recommend making a copy of your FX layer and using that instead of the one already on the avatar as the Ragdoll System will add extra layers and parameters to your animator which you may not want on your other avatars if they use the same FX layer.
+The Punching system requires the [VRLabs Ragdoll system](https://github.com/VRLabs/Ragdoll-System) to be installed onto the avatar first as it builds off of/modifies parts of that system. 
+If you want to add sounds on collisons/ragdolling later make sure to check the boxes on the script here otherwise it won't generate the additional systems. I would also recommend making a copy of your FX layer, Expressions Menu, and Parameters as the Ragdoll System will add extra layers and parameters to your animator which you may not want on your other avatars if they use the same FX layer.
 
 Note: Due to the punching system currently modifying key parts of the Ragdoll system normal use of the system may not function the way it normally does.
 
