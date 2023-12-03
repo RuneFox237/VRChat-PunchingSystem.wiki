@@ -46,5 +46,9 @@ Look for the 'Ragdoll Main' layer in your FX layer and find the 'Ragdoll' and 'R
 Note: I recommend making a copy of each of these animations to make these edits to in order to preserve the old animation in case something goes wrong.
 (selecting an asset like an animation in the Unity Project folder and hitting ctrl+d duplicates the asset.)
 
+## Step 8: Add the Punchable System Menu to your Avatar Menu
+
+Add a sub-menu control to the Avatar's expression menu and give it the 'Punch System Menu - Main' submenu located in the PunchSystem Folder.
+
 Insert Pictures
 
