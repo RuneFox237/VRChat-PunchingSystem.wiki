@@ -17,6 +17,8 @@ _**Question:**_ How do I make it so that more things can activate the Punchable 
 
 _**Answer:**_ If you want to make an avatar that can interact with the base Punchable System you can add a Contact Sender that has one of these tags: Hand, Foot, Weapon. Where the Weapon tag is a Custom Tag. If you want to make your own Custom Tag, make sure to add it to all 18 Contacts under'PunchSystemContacts'. There are 9 on 'HeadContacts' and 9 on the 'ChestContacts'
 
+***
+
 _Add more Questions here_
 
 If you have any questions feel free to DM me on Discord at runefox237. I may also be making a Discord server in the future to help handle this. I will update this wiki with that info if that happens.
