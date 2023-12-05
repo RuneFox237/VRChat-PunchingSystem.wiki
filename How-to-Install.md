@@ -62,4 +62,5 @@ Add a sub-menu control to the Avatar's expression menu and give it the 'Punch Sy
 
 ![](https://imgur.com/dI0RZm5.png)
 
-
+***
+If you run into any issues or have any additional questions, feel free to message me on Discord at runefox237. It may take me a while to respond. I may also be making a discord server to help with handling questions at a later date. I will update this footnote if this happens.
