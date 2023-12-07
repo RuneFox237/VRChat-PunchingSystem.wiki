@@ -58,7 +58,7 @@ Note: I recommend making a copy of each of these animations to make these edits 
 ![](https://imgur.com/aFya1vn.png)
 ![](https://imgur.com/2Mch7Xx.png)
 
-I would also recommend checking the vertical position of the HeadSnap particle to make sure it's correctly aimed at the head as it may not be in the right position for some models
+I would also recommend checking the vertical position of the HeadSnap particle to make sure it's correctly aimed at the head as it may not be in the right position for some models. You'll need to enable both the buffer and particle objects to see the particle system gizmo, just remember to disable them again afterwards
 
 ![](https://imgur.com/qCOxMui.png)
 
