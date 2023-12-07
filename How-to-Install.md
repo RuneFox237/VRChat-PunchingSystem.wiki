@@ -34,7 +34,9 @@ The contacts may be too big or too small for your avatar or too close/too far.
 You can edit these in a couple of ways:
 * If the contact cluster is too low/high you can move the Target objects you added to the armature in the previous step up and down.
 * If the contacts are too small/large, you can change the Scale of the Target objects to change the size of the contacts.
-* You can also change the settings in the contacts themselves, though that will be a tedious task as there are 18 contacts.
+* You can also change the settings in the contacts themselves, though that will be a tedious task as there are 18 contacts. This may be required if you want to get extra height out of the capsules while keeping the radius small by changing them to capsules.
+
+I would recommend going as small as you can, as the larger the contact, the harder it may be for people to activate the contacts properly, especially on larger avatars.
 
 ## Step 5: Merge Animator and Parameters
 Merge the Punchable FX animator and Parameters using [Avatars 3.0 Manager](https://github.com/VRLabs/Avatars-3.0-Manager)
@@ -55,6 +57,11 @@ Note: I recommend making a copy of each of these animations to make these edits 
 
 ![](https://imgur.com/aFya1vn.png)
 ![](https://imgur.com/2Mch7Xx.png)
+
+I would also recommend checking the vertical position of the HeadSnap particle to make sure it's correctly aimed at the head as it may not be in the right position for some models
+
+![](https://imgur.com/qCOxMui.png)
+
 
 ## Step 8: Change Some Values on the Ragdoll Rigidbody
 
