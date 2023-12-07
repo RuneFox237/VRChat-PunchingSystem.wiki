@@ -56,7 +56,13 @@ Note: I recommend making a copy of each of these animations to make these edits 
 ![](https://imgur.com/aFya1vn.png)
 ![](https://imgur.com/2Mch7Xx.png)
 
-## Step 8: Add the Punchable System Menu to your Avatar Menu
+## Step 8: Change Some Values on the Ragdoll Rigidbody
+
+Navigate to the Rigidbodies object within the Ragdoll System container and find the Velocity object there. On the Configurable Joint Component on the Velocity Object look for the Angular X and Angular YZ Drives. There's going to be a field labeled Position Damper on each of these. Set that to 0.5. This will let the rotation actually work on head contact so the avatar full scorpions properly
+
+![](https://imgur.com/DEvn91x.png)
+
+## Step 9: Add the Punchable System Menu to your Avatar Menu
 
 Add a sub-menu control to the Avatar's expression menu and give it the 'Punch System Menu - Main' submenu located in the PunchSystem Folder.
 
