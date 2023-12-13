@@ -42,6 +42,8 @@ I would recommend going as small as you can, as the larger the contact, the hard
 Merge the Punchable FX animator and Parameters using [Avatars 3.0 Manager](https://github.com/VRLabs/Avatars-3.0-Manager)
 When Merging Animators make sure to remove the 0 suffix from Ragdoll so that it properly merges with the already existing parameter. This will probably happen to the 'Ragdoll' and 'Ragdoll.Trigger' parameters. Make sure to delete everything in the fields there as it is a ' 0' (with a space) and not just a '0'
 
+![](https://imgur.com/CNT9Khd.png)
+
 ![](https://imgur.com/4GoyS3v.png)
 
 (Note: The image above may look different from what your animator/parameters might look like as I was using an older version of the Ragdoll System at the time but it should work the same)
