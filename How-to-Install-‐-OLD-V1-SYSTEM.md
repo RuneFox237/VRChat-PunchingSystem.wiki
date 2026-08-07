@@ -1,3 +1,7 @@
+THIS IS FOR THE OLD VERSION OF THE PUNCHABLE SYSTEM.
+I'm keeping this up in case people want to use both the old ragdoll system and the old Punchable System.
+[If you are here for the new version of the Punchable System, please see the documentation for the new version here](https://runefox237.notion.site/VRC-Punchable-Avatar-System-Docs-3b5046b8f1f780e09415d1d2890aeb99)
+
 Warning: At the moment adding the Punching system will require a decent understanding of VRChat Avatar creation as you will need to do a number of things manually to get the system working.
 
 ### Tools needed:
